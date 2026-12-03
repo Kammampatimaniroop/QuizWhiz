@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuizWhiz · online quiz</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-app" id="quizApp">
+    <!-- header -->
+    <div class="quiz-header">
+      <div class="logo">
+        <h1><span>🧠</span> QuizWhiz</h1>
+      </div>
+      <div class="timer-box">
+        <i class="fas fa-clock"></i>
+        <div class="timer-display" id="timerDisplay">30</div>
+      </div>
+    </div>
+
+    <!-- progress -->
+    <div class="progress-info">
+      <span id="questionCounter">Question 1 of 5</span>
+      <span id="scoreLive">Score: 0</span>
+    </div>
+    <div class="progress-bar-bg">
+      <div class="progress-fill" id="progressFill" style="width: 20%;"></div>
+    </div>
+
+    <!-- question card -->
+    <div class="question-container">
+      <div class="question-text" id="questionText">Loading question...</div>
+      <div class="options-grid" id="optionsGrid"></div>
+    </div>
+
+    <!-- action buttons and feedback -->
+    <div class="action-area">
+      <button class="btn btn-outline" id="nextBtn" disabled>Next <i class="fas fa-arrow-right"></i></button>
+      <button class="btn btn-primary" id="restartBtn"><i class="fas fa-rotate-right"></i> Restart</button>
+    </div>
+    <div class="feedback-msg" id="feedbackMsg"></div>
+
+    <!-- score & leaderboard -->
+    <div class="score-leaderboard">
+      <div class="score-panel">
+        <div class="score-label">Your score</div>
+        <div class="score-value" id="finalScore">0<span>/0</span></div>
+      </div>
+      <div class="leaderboard-panel">
+        <h3><i class="fas fa-trophy"></i> Leaderboard</h3>
+        <ul class="leaderboard-list" id="leaderboardList">
+          <li><span class="rank">1</span><span class="player-name">Alex</span><span class="player-score">5/5</span></li>
+          <li><span class="rank">2</span><span class="player-name">Jordan</span><span class="player-score">4/5</span></li>
+          <li><span class="rank">3</span><span class="player-name">Taylor</span><span class="player-score">3/5</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
